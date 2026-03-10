@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sports Hub - Contact Us</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #000; /* black background */
+      color: #ff1493;         /* dark pink font */
+      text-align: center;
+    }
+
+    header {
+      background: #111;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .logo {
+      font-size: 30px;
+      font-weight: bold;
+      color: #ff1493;
+    }
+
+    nav {
+      margin-top: 15px;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+    }
+    nav a:hover {
+      color: #ff1493;
+    }
+
+    .hero {
+      padding: 40px 20px;
+      color: #ff1493;
+    }
+
+    .hero h1 {
+      font-size: 36px;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      max-width: 800px;
+      margin: 0 auto 30px auto;
+      line-height: 1.6;
+    }
+
+    /* Vertical Form */
+    .contact-form {
+      max-width: 500px;
+      margin: 40px auto;
+      background: #111;
+      padding: 30px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(255,255,255,0.2);
+      text-align: left;
+    }
+
+    .contact-form h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #ff1493;
+    }
+
+    .contact-form label {
+      display: block;
+      margin: 10px 0 5px;
+      color: #ff1493;
+    }
+
+    .contact-form input,
+    .contact-form select,
+    .contact-form textarea {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 15px;
+      border-radius: 6px;
+      border: none;
+      background: #333;
+      color: #fff;
+    }
+
+    .contact-form button {
+      width: 100%;
+      padding: 12px;
+      background: #ff1493;
+      border: none;
+      border-radius: 6px;
+      color: #000;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .contact-form button:hover {
+      background: #ff69b4;
+    }
+
+    footer {
+      background: #111;
+      color: #fff;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body class="contact-bg">
+  <!-- Header with navigation -->
+  <header>
+    <div class="logo">🏆 Sports Hub</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Contact Us</h1>
+    <p>Reach out for inquiries, collaborations, or to place your sports gear order.</p>
+  </section>
+
+  <!-- Contact Form -->
+  <section class="contact-form">
+    <h2>Place an Order / Login</h2>
+    <form>
+      <!-- Login Info -->
+      <label for="username">Username</label>
+      <input type="text" id="username" name="username" placeholder="Enter Username" required>
+
+      <label for="password">Password</label>
+      <input type="password" id="password" name="password" placeholder="Enter Password" required>
+
+      <!-- Customer Info -->
+      <label for="name">Full Name</label>
+      <input type="text" id="name" name="name" placeholder="Your Name" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="Your Email" required>
+
+      <label for="phone">Phone Number</label>
+      <input type="tel" id="phone" name="phone" placeholder="Your Phone Number" required>
+
+      <!-- Product Selection -->
+      <label for="product">Select Product</label>
+      <select id="product" name="product" required>
+        <option value="">--Choose an item--</option>
+        <option value="football">Football</option>
+        <option value="basketball">Basketball</option>
+        <option value="cricket-bat">Cricket Bat</option>
+        <option value="tennis-racket">Tennis Racket</option>
+        <option value="shoes">Running Shoes</option>
+        <option value="gloves">Boxing Gloves</option>
+        <option value="helmet">Sports Helmet</option>
+      </select>
+
+      <!-- Quantity -->
+      <label for="quantity">Quantity</label>
+      <input type="number" id="quantity" name="quantity" placeholder="Quantity" min="1" required>
+
+      <!-- Delivery Info -->
+      <label for="address">Delivery Address</label>
+      <textarea id="address" name="address" placeholder="Delivery Address" rows="4" required></textarea>
+
+      <!-- Message -->
+      <label for="message">Additional Notes</label>
+      <textarea id="message" name="message" placeholder="Optional Notes" rows="3"></textarea>
+
+      <!-- Submit -->
+      <button type="submit">Submit Order</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 Sports Hub | Dedicated to Athletes Worldwide</p>
+  </footer>
+</body>
+</html>
